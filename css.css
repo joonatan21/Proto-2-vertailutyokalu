@@ -58,6 +58,15 @@ header{
     height: auto;
 
 }
+.infoText{
+    display: flex;
+    border: 0.5px solid var(--vd-green);
+    background-color: var(--vl-green);
+    margin:1em;
+    padding: 0.3em;
+    font-size: var(--s-1);
+    color: var(--green-variant);
+}
 /*Esimerkki teema napin vaihtuvalle ulkoasulle CSS rakenne
 body.dark .themeBtn{
  background-color: var(--vd-green);
@@ -85,6 +94,10 @@ body.dark h1{
 }
 body.dark p{
     color: var(--vl-green);
+}
+body.dark .infoText{
+    background:var(--d-green) ;
+    border: 0.5px solid var(--l-green);
 }
 body.dark .frontPhoto{
     display: block;
