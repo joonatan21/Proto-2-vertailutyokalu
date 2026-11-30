@@ -106,3 +106,32 @@ body.dark .frontPhoto{
     max-width: 100%;
     height: auto;
 }
+
+/* sivu 2 reittienvertailu */
+
+.comparisonContainer {
+    margin: 30px auto;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+.routeComparison {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.routeSlot {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid var(--vd-green);
+    border-radius: 10px;
+    background-color: var(--vl-green);
+    color: var(--green-variant);
+}
+
+.routeSlot.empty {
+    border-style: dashed;
+    background-color: transparent;
+
+}
