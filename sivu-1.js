@@ -21,3 +21,21 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+document.getElementById("reittiLomake").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+   
+    let paivamaara = document.getElementById("paivamaara").value;
+    let pituus = document.getElementById("pituus").value;
+    let maasto = document.getElementById("maasto").value;
+
+
+    localStorage.setItem("paivamaara", paivamaara);
+    localStorage.setItem("pituus", pituus);
+    localStorage.setItem("maasto", maasto);
+
+
+     window.location.href = "sivu-2.html"
+
+});

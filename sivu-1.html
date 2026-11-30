@@ -9,6 +9,38 @@
     <link rel="stylesheet" href="css.css">
 </head>
 <body>
+    <h1>Luontoreitin lomake</h1>
+
+    <form id="reittiLomake">
+
+        <label for="paivamaara">Päivämäärä:</label>
+        <input type="date" id="paivamaara" required>
+
+        <br><br>
+
+        <label for="pituus">Reitin pituus (km):</label>
+        <input type="number" id="pituus" min="0.1" step="0.1" required>
+
+        <br><br>
+
+        <label for="maasto">Maasto:</label>
+        <select id="maasto" required>
+            <option value="">Valitse maasto</option>
+            <option value="Metsä">Metsä</option>
+            <option value="Suo">Suo</option>
+            <option value="Kallio">Kallio</option>
+            <option value="Rantareitti">Rantareitti</option>
+            <option value="Sekamaasto">Sekamaasto</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Tallenna tiedot</button>
+
+    </form>
+
+    <script src="sivu-1.js" defer></script>
+
     
 </body>
 </html>

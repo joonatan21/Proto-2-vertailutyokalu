@@ -8,7 +8,30 @@
     <link rel="stylesheet" href="stylesheet.css">
     <link rel="stylesheet" href="css.css">
 </head>
+    <title>Tallennetut reittitiedot</title>
+</head>
 <body>
-    
+
+    <h1>Tallennetut luontoreitin tiedot</h1>
+
+    <p>Päivämäärä: <span id="paivamaara"></span></p>
+
+    <p>Reitin pituus: <span id="pituus"></span> km</p>
+
+    <p>Maasto: <span id="maasto"></span></p>
+
+    <script>
+        document.getElementById("paivamaara").textContent =
+            localStorage.getItem("paivamaara");
+
+        document.getElementById("pituus").textContent =
+            localStorage.getItem("pituus");
+
+        document.getElementById("maasto").textContent =
+            localStorage.getItem("maasto");
+    </script>
+
+</body>
+</html>
 </body>
 </html>
