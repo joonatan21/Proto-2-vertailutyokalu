@@ -5,6 +5,7 @@ body {
     margin: 0;
 }
 
+
 h1, h2, h3 {
     font-family: 'Playfair Display', serif;
 }
@@ -54,3 +55,33 @@ body.dark .themeBtn{
  background-color: var(--vd-green);
 }
 */
+body.dark{
+    background-color: var(--sd-green);
+}
+body.dark header{
+    background-color: var(--vd-green);
+}
+body.dark nav{
+    background-color: var(--vd-green);
+}
+body.dark nav a{
+    color: var(--l-green);
+}
+body.dark .themeBtn{
+    background-color: var(--sd-green);
+    border: 1px solid var(--ld-green);
+    color: var(--vl-green);
+}
+body.dark h1{
+    color: var(--green);
+}
+body.dark p{
+    color: var(--vl-green);
+}
+body.dark .frontPhoto{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+}
