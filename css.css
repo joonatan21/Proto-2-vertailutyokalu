@@ -21,6 +21,8 @@ nav {
     gap: 25px;
     padding: 20px;
     background-color: #e8eee5;
+    margin-right: auto;
+
 }
 nav a {
     text-decoration: none;
@@ -28,15 +30,22 @@ nav a {
     font-family: 'Lato', sans-serif;
     font-weight: bold;
 }
+header{
+    display: flex;
+    background-color: #e8eee5;
+    align-items: center;
+}
 
 /* Teema painikkeen ulkoasu */
 .themeBtn {
+    margin-left: auto;
     padding: 10px 18px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-family: 'Lato', sans-serif;
     font-weight: bold;
+    border: 0.5px solid var(--sd-green);
 }
 
 /* Etusivun kuvan mukauttaminen */
