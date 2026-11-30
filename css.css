@@ -46,7 +46,8 @@ header{
     cursor: pointer;
     font-family: 'Lato', sans-serif;
     font-weight: bold;
-    border: 0.5px solid var(--sd-green);
+    background-color:#e8eee5 ;
+    color: var(--sd-green);
 }
 
 /* Etusivun kuvan mukauttaminen */
@@ -85,8 +86,7 @@ body.dark nav a{
     color: var(--l-green);
 }
 body.dark .themeBtn{
-    background-color: var(--sd-green);
-    border: 1px solid var(--ld-green);
+    background-color: var(--vd-green);
     color: var(--vl-green);
 }
 body.dark h1{
