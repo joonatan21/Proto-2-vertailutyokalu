@@ -1,5 +1,6 @@
 //sivun 1 JavaScript tänne
 
+
 document.addEventListener("DOMContentLoaded", function () {
 
     const otsikko = document.querySelector("h1");
@@ -25,12 +26,12 @@ document.getElementById("reittiLomake").addEventListener("submit", function(even
 
     event.preventDefault();
 
-   
+    let reitinNimi = document.getElementById("Reitin nimi").value;
     let paivamaara = document.getElementById("paivamaara").value;
     let pituus = document.getElementById("pituus").value;
     let maasto = document.getElementById("maasto").value;
 
-
+    localStorage.setItem("Reitin nimi", reitinNimi);
     localStorage.setItem("paivamaara", paivamaara);
     localStorage.setItem("pituus", pituus);
     localStorage.setItem("maasto", maasto);
@@ -39,3 +40,35 @@ document.getElementById("reittiLomake").addEventListener("submit", function(even
      window.location.href = "sivu-2.html"
 
 });
+
+const themeBtn = document.getElementById("theme")
+
+
+
+
+
+
+
+const tallennettu = localStorage.getItem("teema");
+if (tallennettu === "dark") {
+      document.body.classList.toggle("light");
+      document.body.classList.toggle("dark");
+}
+
+
+themeBtn.addEventListener("click", function(){
+    document.body.classList.toggle("light");
+    document.body.classList.toggle("dark");
+      if (document.body.classList.contains("dark")) {
+        localStorage.setItem("teema", "dark");
+      } else {
+        localStorage.setItem("teema", "light");
+      }
+    
+    if (document.getElementById("frontPhoto").src === "EtusivuKuvaPieni.jpg"){
+        document.getElementById("frontPhoto").src = "EtusivuKuvaPieniDark.jpg"
+      }else{
+        document.getElementById("frontPhoto").src = "EtusivuKuvaPieni.jpg";
+      }
+})
+

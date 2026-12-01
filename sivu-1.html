@@ -4,14 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reittivertailu</title>
-    <script src="sivu-1.js" defer></script>
+    <script src="sivu-1.js" src="sivu-2.js" defer></script>
     <link rel="stylesheet" href="stylesheet.css">
     <link rel="stylesheet" href="css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <h1>Luontoreitin lomake</h1>
 
-    <form id="reittiLomake">
+    
+<body class="light">
+    <header class="page1Header light">
+       <button id="theme" class="themeBtn light" type="button">Teema</button>
+        <nav>
+            <a class="light" href="sivu-1.html">Etusivu</a>
+            <a class="light" href="sivu-2.html">Vertailu</a>
+        </nav>
+    </header>
+<h1 class="light">Luonto Reitti</h1>
+<form id="reittiLomake">
+
+        <label for="Reitin nimi">Reitin nimi:</label>
+        <input type="text" id="Reitin nimi" required>
 
         <label for="paivamaara">Päivämäärä:</label>
         <input type="date" id="paivamaara" required>
@@ -39,8 +53,5 @@
 
     </form>
 
-    <script src="sivu-1.js" defer></script>
-
-    
 </body>
 </html>
