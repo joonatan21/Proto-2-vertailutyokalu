@@ -25,21 +25,19 @@
     </header>
     <h1>Reittien vertailu</h1>
 
+
     <section class="savedRoutesSection">
-        <ul class="savedRoutes" id="savedRoutes">
-            <li class="savedRoute" id="savedRoute"><p>Tallenna vähintään kaksi reittiä etusivulla..</p></li>
-        </ul>
-    </section>
-    <section>
+        <div class="savedRoutes" id="savedRoutes">
+            <div class="savedRoute" id="savedRoute">
+                <p>Reitin nimi: <span id="Reitin nimi"></span></p>
 
-    <p>Reitin nimi: <span id="Reitin nimi"></span></p>
+                <p>Päivämäärä: <span id="paivamaara"></span></p>
 
-    <p>Päivämäärä: <span id="paivamaara"></span></p>
+                <p>Reitin pituus: <span id="pituus"></span> km</p>
 
-    <p>Reitin pituus: <span id="pituus"></span> km</p>
-
-    <p>Maasto: <span id="maasto"></span></p>
-
+                <p>Maasto: <span id="maasto"></span></p>
+            </div>
+        </div>
     <script defer>
         
         document.getElementById("Reitin nimi").textContent = 

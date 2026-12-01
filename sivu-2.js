@@ -1,6 +1,13 @@
 //Sivun 2 JavaScript tänne
 const themeBtn = document.getElementById("themeP2");
-const savedRoutes = document.getElementById("savedRoutes");
+const savedRoute = document.getElementById("savedRoute");
+const tiedotLi = localStorage.getItem("tiedotLomakkeesta")
+
+console.log(tiedotLi,tiedotLi[5])
+
+
+
+
 
 
 

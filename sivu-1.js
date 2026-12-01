@@ -26,12 +26,15 @@ document.addEventListener("DOMContentLoaded", function () {
 document.getElementById("reittiLomake").addEventListener("submit", function(event) {
 
     event.preventDefault();
-
+    let num=1
     let reitinNimi = document.getElementById("Reitin nimi").value;
     let paivamaara = document.getElementById("paivamaara").value;
     let pituus = document.getElementById("pituus").value;
     let maasto = document.getElementById("maasto").value;
+    let lomakeTiedot=[reitinNimi,paivamaara,pituus,maasto,num]
+    num+=1
 
+    localStorage.setItem("tiedotLomakkeesta", lomakeTiedot)
     localStorage.setItem("Reitin nimi", reitinNimi);
     localStorage.setItem("paivamaara", paivamaara);
     localStorage.setItem("pituus", pituus);
