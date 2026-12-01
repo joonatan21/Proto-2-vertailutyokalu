@@ -15,7 +15,22 @@
 </head>
 <body>
 
-    <h1>Tallennetut luontoreitin tiedot</h1>
+<body class="light">
+    <header class="page2Header light">
+       <button id="themeP2" class="themeBtn light" type="button">Teema</button>
+        <nav class="light">
+            <a class="light" href="sivu-1.html">Etusivu</a>
+            <a class="light" href="sivu-2.html">Vertailu</a>
+        </nav>
+    </header>
+    <h1>Reittien vertailu</h1>
+
+    <section class="savedRoutesSection">
+        <ul class="savedRoutes" id="savedRoutes">
+            <li class="savedRoute" id="savedRoute"><p>Tallenna vähintään kaksi reittiä etusivulla..</p></li>
+        </ul>
+    </section>
+    <section>
 
     <p>Reitin nimi: <span id="Reitin nimi"></span></p>
 
@@ -25,7 +40,8 @@
 
     <p>Maasto: <span id="maasto"></span></p>
 
-    <script>
+    <script defer>
+        
         document.getElementById("Reitin nimi").textContent = 
             localStorage.getItem("Reitin nimi");
             
@@ -39,23 +55,8 @@
             localStorage.getItem("maasto");
     </script>
 
-</body>
-</html>
 
-<body class="light">
-    <header class="page2Header light">
-       <button id="themeP2" class="themeBtn light" type="button">Teema</button>
-        <nav class="light">
-            <a class="light" href="sivu-1.html">Etusivu</a>
-            <a class="light" href="sivu-2.html">Vertailu</a>
-        </nav>
-    </header>
-    <h1>Reittien vertailu</h1>
 
-    <section class="savedRoutesSection">
-        <ul class="savedRoutes">
-            <li class="savedRoute" id="savedRoute"><p>Tallenna vähintään kaksi reittiä etusivulla..</p></li>
-        </ul>
     </section>
 <main class="comparisonContainer">
 

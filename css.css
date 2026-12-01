@@ -3,6 +3,9 @@
 body {
     font-family: 'Lato', sans-serif;
     margin: 0;
+    background-color: #e8eee5;
+    color: #263d2b;
+    padding: 40px;
 }
 
 
@@ -126,15 +129,6 @@ body.dark .frontPhoto{
 
 
 
-/* Koko sivun tyyli */
-body {
-    background-color: #e8eee5;
-    font-family: Arial, sans-serif;
-    color: #263d2b;
-    margin: 0;
-    padding: 40px;
-}
-
 /* Lomakkeen päälaatikko */
 form {
     background-color: #f8f7ef;
@@ -147,12 +141,7 @@ form {
 }
 
 /* Otsikko */
-h1 {
-    color: #315b3b;
-    text-align: center;
-    font-size: 25px;
-    margin-bottom: 25px;
-}
+
 
 /* Jokainen lomakkeen kohta */
 label {
@@ -186,7 +175,7 @@ input:focus, select:focus {
 }
 
 /* Tallennuspainike */
-button, input[type="submit"] {
+button[type="submit"], input[type="submit"], .next {
     background-color: #355e3b;
     color: white;
     padding: 12px 20px;

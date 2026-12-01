@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
     otsikko.insertAdjacentElement("afterend", tervetuloa);
 
     const painike = document.createElement("button");
+    painike.classList.add("next")
     painike.textContent = "Tutustu reitteihin";
 
     tervetuloa.insertAdjacentElement("afterend", painike);
