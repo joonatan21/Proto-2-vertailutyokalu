@@ -68,6 +68,23 @@ header{
     font-size: var(--s-1);
     color: var(--green-variant);
 }
+.savedRoutes{
+    border: 2px solid var(--sd-green);
+    margin: 0.4em;
+}
+.savedRoute{
+    color: var(--d-green);
+    list-style: none;
+    padding: 0.6em;
+    margin: 1em;
+    border: 2px dashed var(--vd-green);
+    border-radius: 7px;
+}
+.savedRoute.chosen{
+    border: 1px solid var(--vd-green);
+    background-color: #e8eee5;
+    color: var(--green);
+}
 /*Esimerkki teema napin vaihtuvalle ulkoasulle CSS rakenne
 body.dark .themeBtn{
  background-color: var(--vd-green);
@@ -106,7 +123,26 @@ body.dark .frontPhoto{
     max-width: 100%;
     height: auto;
 }
+body.dark .savedRoute{
+    border: 2px dashed var(--green);
+}
+body.dark .savedRoute.chosen{
+    background-color: var(--d-green);
+    color: var(--l-green);
+    border: 1px solid var(--green);
+}
+body.dark .savedRoutes{
+    border: 1px solid var(--l-green);
+}
+body.dark .routeComparison{
 
+}
+body.dark .routeSlot{
+    color: var(--l-green);
+}
+body.dark .routeSlot.empty{
+    border: 1px dashed var(--vl-green);
+}
 /* sivu 2 reittienvertailu */
 
 .comparisonContainer {
