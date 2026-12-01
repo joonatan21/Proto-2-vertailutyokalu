@@ -1,7 +1,10 @@
 //Sivun 2 JavaScript tänne
 const themeBtn = document.getElementById("themeP2");
+const savedRoute = document.getElementById("savedRoute");
 
-
+savedRoute.addEventListener("click", ()=>{
+  savedRoute.classList.toggle("chosen")
+})
 
 const tallennettu = localStorage.getItem("teema");
 if (tallennettu === "dark") {
@@ -17,3 +20,4 @@ themeBtn.addEventListener("click", function () {
     localStorage.setItem("teema", "light");
   }
 });
+
