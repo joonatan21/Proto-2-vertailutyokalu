@@ -1,1 +1,188 @@
 /*Perus CSS tänne*/
+
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+h1 {
+    text-align: center;
+    margin-top: 35px;
+    color: var(--green-variant);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: #e8eee5;
+    margin-right: auto;
+
+}
+nav a {
+    text-decoration: none;
+    color: var(--green-variant);
+    font-family: 'Lato', sans-serif;
+    font-weight: bold;
+}
+header{
+    display: flex;
+    background-color: #e8eee5;
+    align-items: center;
+}
+
+/* Teema painikkeen ulkoasu */
+.themeBtn {
+    font-size: 16px;
+    margin-left: auto;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Lato', sans-serif;
+    font-weight: bold;
+    background-color:#e8eee5 ;
+    color: var(--sd-green);
+}
+
+/* Etusivun kuvan mukauttaminen */
+.frontPhoto {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+
+}
+.infoText{
+    display: flex;
+    border: 0.5px solid var(--vd-green);
+    background-color: var(--vl-green);
+    margin:1em;
+    padding: 0.3em;
+    font-size: var(--s-1);
+    color: var(--green-variant);
+}
+/*Esimerkki teema napin vaihtuvalle ulkoasulle CSS rakenne
+body.dark .themeBtn{
+ background-color: var(--vd-green);
+}
+*/
+body.dark{
+    background-color: var(--sd-green);
+}
+body.dark header{
+    background-color: var(--vd-green);
+}
+body.dark nav{
+    background-color: var(--vd-green);
+}
+body.dark nav a{
+    color: var(--l-green);
+}
+body.dark .themeBtn{
+    background-color: var(--vd-green);
+    color: var(--vl-green);
+}
+body.dark h1{
+    color: var(--green);
+}
+body.dark p{
+    color: var(--vl-green);
+}
+body.dark .infoText{
+    background:var(--d-green) ;
+    border: 0.5px solid var(--l-green);
+}
+body.dark .frontPhoto{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Koko sivun tyyli */
+body {
+    background-color: #e8eee5;
+    font-family: Arial, sans-serif;
+    color: #263d2b;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Lomakkeen päälaatikko */
+form {
+    background-color: #f8f7ef;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #8a9b79;
+    box-shadow: 0 5px 15px rgba(35, 60, 35, 0.15);
+}
+
+/* Otsikko */
+h1 {
+    color: #315b3b;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Jokainen lomakkeen kohta */
+label {
+    display: block;
+    background-color: #e3eadc;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border-left: 5px solid #54764c;
+    font-weight: bold;
+}
+
+/* Syöttökentät */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #9aaa8c;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #263d2b;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Kun kenttää klikataan */
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid #527a4c;
+    background-color: #f4f8ef;
+}
+
+/* Tallennuspainike */
+button, input[type="submit"] {
+    background-color: #355e3b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+/* Painikkeen hover-efekti */
+button:hover, input[type="submit"]:hover {
+    background-color: #6b8b57;
+    transform: scale(1.03);
+}
