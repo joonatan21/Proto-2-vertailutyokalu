@@ -224,6 +224,16 @@ body.dark .routeSlot.empty{
     padding: 20px;
 }
 
+.comparisonInfo {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 1000px;
+    border: 1px solid var(--vd-green);
+    border-radius: 10px;
+    background-color: var(--vl-green);
+    color: var(--green-variant);
+}
+
 .routeComparison {
     display: flex;
     gap: 20px;
@@ -245,3 +255,7 @@ body.dark .routeSlot.empty{
 
 }
 
+.routeSlot.full {
+    border-style: solid;
+    background-color: var(--vl-green);
+}
