@@ -2,18 +2,9 @@
 
 const themeBtn = document.getElementById("themeP2");
 const lista = document.getElementById("savedRoutes");
-
-const nimi = document.getElementById("n");
-const pvm = document.getElementById("pa");
-const pituus = document.getElementById("pi");
-const maasto = document.getElementById("ma");
-
-function tyhjennaTiedot() {
-  nimi.textContent = "Reitti 1";
-  pvm.textContent = "Valitse tallennettu reitti";
-  pituus.textContent = "";
-  maasto.textContent = "";
-}
+const reitti1 = document.getElementById("reitti1");
+const reitti2 = document.getElementById("reitti2");
+const vertailunTiedot = document.getElementById("vertailunTiedot");
 
 function lisaaRivi(kortti, otsikko, arvo) {
   const p = document.createElement("p");
@@ -30,6 +21,16 @@ if (reitit.length === 0) {
 }
 
 reitit.forEach(function (reitti) {
+  const vaihtoehto1 = document.createElement("option");
+vaihtoehto1.value = reitti.nimi;
+vaihtoehto1.textContent = reitti.nimi;
+reitti1.append(vaihtoehto1);
+
+const vaihtoehto2 = document.createElement("option");
+vaihtoehto2.value = reitti.nimi;
+vaihtoehto2.textContent = reitti.nimi;
+reitti2.append(vaihtoehto2);
+
   const kortti = document.createElement("div");
   kortti.classList.add("savedRoute");
 
@@ -38,26 +39,14 @@ reitit.forEach(function (reitti) {
   lisaaRivi(kortti, "Reitin pituus", reitti.pituus + " km");
   lisaaRivi(kortti, "Maasto", reitti.maasto);
 
-  kortti.addEventListener("click", function () {
-    const oliValittu = kortti.classList.contains("chosen");
-
-    document.querySelectorAll(".savedRoute").forEach(function (k) {
-      k.classList.remove("chosen");
-    });
-
-    if (oliValittu) {
-      tyhjennaTiedot();
-    } else {
-      kortti.classList.add("chosen");
-      nimi.textContent = reitti.nimi;
-      pvm.textContent = reitti.paivamaara;
-      pituus.textContent = reitti.pituus + " km";
-      maasto.textContent = reitti.maasto;
-    }
-  });
 
   lista.append(kortti);
 });
+ function vertaileReitteja() {
+  vertailunTiedot.textContent = "";
+}
+reitti1.addEventListener("change", vertaileReitteja);
+reitti2.addEventListener("change", vertaileReitteja);
 
 const tallennettu = localStorage.getItem("teema");
 if (tallennettu === "dark") {
