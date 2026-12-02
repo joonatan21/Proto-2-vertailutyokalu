@@ -4,16 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reittivertailu</title>
-    <script src="sivu-2.js" src="sivu-1.js" defer></script>
+    <script src="sivu-2.js" defer></script>
     <link rel="stylesheet" href="stylesheet.css">
     <link rel="stylesheet" href="css.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
-
-</head>
-<body>
 
 <body class="light">
     <header class="page2Header light">
@@ -27,31 +24,7 @@
 
 
     <section class="savedRoutesSection">
-        <div class="savedRoutes" id="savedRoutes">
-            <div class="savedRoute" id="savedRoute">
-                <p>Reitin nimi: <span id="Reitin nimi"></span></p>
-
-                <p>Päivämäärä: <span id="paivamaara"></span></p>
-
-                <p>Reitin pituus: <span id="pituus"></span> km</p>
-
-                <p>Maasto: <span id="maasto"></span></p>
-            </div>
-        </div>
-    <script defer>
-        
-        document.getElementById("Reitin nimi").textContent = 
-            localStorage.getItem("Reitin nimi");
-            
-        document.getElementById("paivamaara").textContent =
-            localStorage.getItem("paivamaara");
-
-        document.getElementById("pituus").textContent =
-            localStorage.getItem("pituus");
-
-        document.getElementById("maasto").textContent =
-            localStorage.getItem("maasto");
-    </script>
+        <div class="savedRoutes" id="savedRoutes"></div>
 
 
 
@@ -63,8 +36,10 @@
     <section class="routeComparison">
 
         <div class="routeSlot empty">
-            <h2>Reitti 1</h2>
-            <p>Valitse tallennettu reitti</p>
+            <h2 id="n">Reitti 1</h2>
+            <p id="pa">Valitse tallennettu reitti</p>
+            <p id="pi"></p>
+            <p id="ma"></p>
         </div>
 
         <div class="routeSlot empty">
