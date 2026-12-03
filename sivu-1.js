@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const painike = document.createElement("button");
     painike.classList.add("next");
     painike.textContent = "Tutustu reitteihin";
+    painike.classList.add("tBtn")
     tervetuloa.insertAdjacentElement("afterend", painike);
 
     painike.addEventListener("click", function () {

@@ -7,7 +7,9 @@ body {
     color: #263d2b;
     padding: 40px;
 }
-
+.formi{
+    background-color: var(--sl-green);
+}
 
 h1, h2, h3 {
     font-family: 'Playfair Display', serif;
@@ -129,6 +131,17 @@ body.dark .frontPhoto{
 body.dark .reittiValinta, body.dark .reittiValitsin{
     background-color: var(--green);
     color: var(--sl-green);
+}
+body.dark .comparisonInfo{
+    background-color: var(--green);
+    color: var(--vl-green);
+}
+body.dark .formi{
+    background-color: var(--vl-green);
+}
+body.dark .tBtn{
+    background-color: var(--d-green);
+    color: var(--vl-green);
 }
 
 
