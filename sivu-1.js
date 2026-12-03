@@ -8,11 +8,12 @@ document.addEventListener("DOMContentLoaded", function () {
     tervetuloa.textContent = "Tervetuloa tutustumaan luontoreitteihin!";
     otsikko.insertAdjacentElement("afterend", tervetuloa);
 
+    const kuva = document.getElementById("frontPhoto");
     const painike = document.createElement("button");
     painike.classList.add("next");
     painike.textContent = "Tutustu reitteihin";
     painike.classList.add("tBtn")
-    tervetuloa.insertAdjacentElement("afterend", painike);
+    kuva.insertAdjacentElement("afterend", painike);
 
     painike.addEventListener("click", function () {
         window.location.href = "sivu-2.html";
