@@ -56,7 +56,7 @@ if (tallennettu === "dark") {
     document.body.classList.toggle("light");
     document.body.classList.toggle("dark");
 }
-paivitaKuva();
+
 
 themeBtn.addEventListener("click", function () {
     document.body.classList.toggle("light");
