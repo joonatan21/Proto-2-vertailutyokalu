@@ -97,16 +97,16 @@ body.dark{
     background-color: var(--sd-green);
 }
 body.dark header{
-    background-color: var(--vd-green);
+    background-color: var(--sd-green);
 }
 body.dark nav{
-    background-color: var(--vd-green);
+    background-color: var(--sd-green);
 }
 body.dark nav a{
     color: var(--l-green);
 }
 body.dark .themeBtn{
-    background-color: var(--vd-green);
+    background-color: var(--sd-green);
     color: var(--vl-green);
 }
 body.dark h1{
@@ -125,6 +125,10 @@ body.dark .frontPhoto{
     margin-right: auto;
     max-width: 100%;
     height: auto;
+}
+body.dark .reittiValinta, body.dark .reittiValitsin{
+    background-color: var(--green);
+    color: var(--sl-green);
 }
 
 
@@ -258,4 +262,12 @@ body.dark .routeSlot.empty{
 .routeSlot.full {
     border-style: solid;
     background-color: var(--vl-green);
+}
+.reittiValitsin{
+    background-color: var(--sl-green);
+    font-family: inherit;
+}
+.reittiValinta{
+    background-color: var(--sl-green);
+    font-family: inherit;
 }

@@ -24,11 +24,13 @@ reitit.forEach(function (reitti) {
   const vaihtoehto1 = document.createElement("option");
 vaihtoehto1.value = reitti.nimi;
 vaihtoehto1.textContent = reitti.nimi;
+vaihtoehto1.classList.add("reittiValinta")
 reitti1.append(vaihtoehto1);
 
 const vaihtoehto2 = document.createElement("option");
 vaihtoehto2.value = reitti.nimi;
 vaihtoehto2.textContent = reitti.nimi;
+vaihtoehto2.classList.add("reittiValinta");
 reitti2.append(vaihtoehto2);
 
   const kortti = document.createElement("div");
