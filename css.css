@@ -137,10 +137,28 @@ body.dark .comparisonInfo{
     color: var(--vl-green);
 }
 body.dark .formi{
-    background-color: var(--vl-green);
+    background-color: var(--d-green);
+    border-color: var(--vl-green);
 }
 body.dark .tBtn{
-    background-color: var(--d-green);
+    background-color: var(--vd-green);
+    border:1px solid var(--vl-green);
+    color: var(--vl-green);
+}
+body.dark .formi label{
+    background-color: var(--vd-green);
+    color: var(--vl-green);
+}
+body.dark .formi input{
+    font-family: inherit;
+    background-color: var(--vd-green);
+    border: 2px solid var(--vl-green);
+    color: var(--vl-green);
+}
+body.dark .formi select{
+    font-family: inherit;
+    background-color: var(--vd-green);
+    border: 2px solid var(--vl-green);
     color: var(--vl-green);
 }
 

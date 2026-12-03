@@ -68,5 +68,5 @@ themeBtn.addEventListener("click", function () {
         localStorage.setItem("teema", "light");
     }
 
-    ;
+    
 });
